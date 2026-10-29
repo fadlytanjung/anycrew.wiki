@@ -32,4 +32,4 @@ silent scope or architecture changes.
 
 ## Related
 
-[Lifecycle and Phases](Lifecycle-and-Phases.md) · [Implementation Status](Implementation-Status.md)
+[Lifecycle and Phases](Lifecycle-and-Phases) · [Implementation Status](Implementation-Status)

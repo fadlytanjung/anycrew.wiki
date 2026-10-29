@@ -30,4 +30,4 @@ short. The cheapest model that passes is the right one.
 
 ## Related
 
-[Agents, Skills and Rules](Agents-Skills-Rules.md)
+[Agents, Skills and Rules](Agents-Skills-Rules)

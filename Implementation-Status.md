@@ -35,4 +35,4 @@ session summary rather than a test.
 
 ## Related
 
-[Spec, Plan and Tasks](Spec-Plan-Tasks.md) · [Gates](Gates-and-Human-in-the-Loop.md)
+[Spec, Plan and Tasks](Spec-Plan-Tasks) · [Gates](Gates-and-Human-in-the-Loop)

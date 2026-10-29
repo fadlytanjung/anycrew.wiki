@@ -25,16 +25,16 @@ product.
 | Small, ordered tasks | `tasks.md` is a checklist; the implementer takes the first unchecked task and makes one commit |
 | Test first | tasks with logic are marked **TDD**; the failing test is written and run before the change |
 | Docs and code change together | the status doc is updated in the same commit; drift is caught by `/crew-verify` |
-| A person approves | the spec is `Ready` only when a person says so (see [Gates](Gates-and-Human-in-the-Loop.md)) |
+| A person approves | the spec is `Ready` only when a person says so (see [Gates](Gates-and-Human-in-the-Loop)) |
 
 ## The artefacts, in order
 
-1. [Constitution](Constitution.md): what every change must respect.
+1. [Constitution](Constitution): what every change must respect.
 2. Decision (`docs/01`): what we are building and why.
-3. [PRD](Product-Requirements-Document.md): for whom, what, in what priority.
-4. Architecture, data model, API contract and [ADRs](Architecture-Decision-Record.md): how.
-5. [Spec, plan, tasks](Spec-Plan-Tasks.md) per feature: the unit of work.
-6. [Implementation status](Implementation-Status.md): what is actually built.
+3. [PRD](Product-Requirements-Document): for whom, what, in what priority.
+4. Architecture, data model, API contract and [ADRs](Architecture-Decision-Record): how.
+5. [Spec, plan, tasks](Spec-Plan-Tasks) per feature: the unit of work.
+6. [Implementation status](Implementation-Status): what is actually built.
 
 ## Example
 
@@ -45,5 +45,5 @@ commit is `feat(012): export a month as CSV` with `Tasks: T012-01` and `AC: AC-0
 
 ## Related
 
-[Lifecycle and Phases](Lifecycle-and-Phases.md) · [Acceptance Criteria](Acceptance-Criteria.md) ·
-[Gates](Gates-and-Human-in-the-Loop.md)
+[Lifecycle and Phases](Lifecycle-and-Phases) · [Acceptance Criteria](Acceptance-Criteria) ·
+[Gates](Gates-and-Human-in-the-Loop)

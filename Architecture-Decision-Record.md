@@ -12,7 +12,7 @@ an explicit options table and a "how to revisit" section.
 
 - Choosing a database, a cloud, a protocol, a framework, an orchestration model.
 - Changing scope in a way that invalidates earlier documents.
-- Amending a [constitution](Constitution.md) principle.
+- Amending a [constitution](Constitution) principle.
 - Any time a reviewer asks "why did we do it this way?" and the answer is not in a document.
 
 ## When not to
@@ -40,4 +40,4 @@ ADRs too, in the repository's `docs/adr/`.
 
 ## Related
 
-[Constitution](Constitution.md) · [Spec, Plan and Tasks](Spec-Plan-Tasks.md)
+[Constitution](Constitution) · [Spec, Plan and Tasks](Spec-Plan-Tasks)

@@ -39,4 +39,4 @@ list rendered to every assistant is on the roadmap.
 
 ## Related
 
-[Agents, Skills and Rules](Agents-Skills-Rules.md) · [Hooks](Hooks.md)
+[Agents, Skills and Rules](Agents-Skills-Rules) · [Hooks](Hooks)

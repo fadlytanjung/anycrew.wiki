@@ -23,7 +23,7 @@ how a demo exists on day two instead of day ten.
 A task fits one implementer run: one or two files, one behaviour, its ACs listed. Tasks are ordered
 by dependency and never depend on a later task. Logic gets a **TDD** marker; UI gets the states to
 check; data gets the migration steps. The last task of every spec updates
-[implementation status](Implementation-Status.md).
+[implementation status](Implementation-Status).
 
 ```
 - [ ] **T009-03** **TDD** every (kind, action) pair: allowed succeed, others `422`. (AC-009-5)
@@ -39,4 +39,4 @@ check; data gets the migration steps. The last task of every spec updates
 
 ## Related
 
-[Acceptance Criteria](Acceptance-Criteria.md) · [Spec-Driven Development](Spec-Driven-Development.md)
+[Acceptance Criteria](Acceptance-Criteria) · [Spec-Driven Development](Spec-Driven-Development)

@@ -6,18 +6,18 @@ order below.
 
 ## Reading order
 
-1. [Spec-Driven Development](Spec-Driven-Development.md): the method everything else serves
-2. [Lifecycle and Phases](Lifecycle-and-Phases.md): discover → define → design → specify → build → verify → ship → record
-3. [Constitution](Constitution.md): the principles every change is checked against
-4. [Product Requirements Document](Product-Requirements-Document.md) and [Acceptance Criteria](Acceptance-Criteria.md)
-5. [Architecture Decision Record](Architecture-Decision-Record.md)
-6. [Spec, Plan and Tasks](Spec-Plan-Tasks.md): the feature loop
-7. [Implementation Status](Implementation-Status.md): the one doc that says what is built
-8. [Agents, Skills and Rules](Agents-Skills-Rules.md): the three kinds of customisation
-9. [Model Tiers](Model-Tiers.md): fast, balanced, strong
-10. [Gates and Human-in-the-Loop](Gates-and-Human-in-the-Loop.md)
-11. [Hooks](Hooks.md), [Presets](Presets.md), [Standards](Standards.md)
-12. [Glossary](Glossary.md) and [FAQ](FAQ.md)
+1. [Spec-Driven Development](Spec-Driven-Development): the method everything else serves
+2. [Lifecycle and Phases](Lifecycle-and-Phases): discover → define → design → specify → build → verify → ship → record
+3. [Constitution](Constitution): the principles every change is checked against
+4. [Product Requirements Document](Product-Requirements-Document) and [Acceptance Criteria](Acceptance-Criteria)
+5. [Architecture Decision Record](Architecture-Decision-Record)
+6. [Spec, Plan and Tasks](Spec-Plan-Tasks): the feature loop
+7. [Implementation Status](Implementation-Status): the one doc that says what is built
+8. [Agents, Skills and Rules](Agents-Skills-Rules): the three kinds of customisation
+9. [Model Tiers](Model-Tiers): fast, balanced, strong
+10. [Gates and Human-in-the-Loop](Gates-and-Human-in-the-Loop)
+11. [Hooks](Hooks), [Presets](Presets), [Standards](Standards)
+12. [Glossary](Glossary) and [FAQ](FAQ)
 
 ## Where things live
 

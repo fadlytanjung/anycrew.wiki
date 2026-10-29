@@ -26,4 +26,4 @@ pivot. The order protects one thing: no code before a spec, no spec before a dec
 
 ## Related
 
-[Spec-Driven Development](Spec-Driven-Development.md) · [Gates](Gates-and-Human-in-the-Loop.md)
+[Spec-Driven Development](Spec-Driven-Development) · [Gates](Gates-and-Human-in-the-Loop)

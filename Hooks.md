@@ -30,4 +30,4 @@ hook off with `"hooks": { "lint_after_edit": false }` in `.anycrew/config.json`.
 
 ## Related
 
-[Agents, Skills and Rules](Agents-Skills-Rules.md) · [Standards](Standards.md)
+[Agents, Skills and Rules](Agents-Skills-Rules) · [Standards](Standards)

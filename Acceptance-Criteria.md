@@ -34,4 +34,4 @@ test changes in the same commit. Never change the test's expectation to match a 
 
 ## Related
 
-[Spec, Plan and Tasks](Spec-Plan-Tasks.md) · [PRD](Product-Requirements-Document.md)
+[Spec, Plan and Tasks](Spec-Plan-Tasks) · [PRD](Product-Requirements-Document)

@@ -27,7 +27,7 @@ template and the "done when". The method lives in the agents and templates, so a
 
 Front matter: `trigger` (`always_on`, `glob` with `globs`, `model_decision`, `manual`) and
 `description`. Always-on rules are the process, the architecture boundaries and security; path
-rules carry stack conventions from the [preset](Presets.md); `model_decision` rules load when the
+rules carry stack conventions from the [preset](Presets); `model_decision` rules load when the
 assistant judges them relevant (LLM features, testing, docs).
 
 ## How they combine
@@ -38,4 +38,4 @@ plus the backend rule for the files it edits. A **hook** lints the file it just 
 
 ## Related
 
-[Model Tiers](Model-Tiers.md) · [Hooks](Hooks.md) · [Standards](Standards.md)
+[Model Tiers](Model-Tiers) · [Hooks](Hooks) · [Standards](Standards)

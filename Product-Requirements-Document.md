@@ -30,4 +30,4 @@ commit. When a reviewer asks "where is FR-012 proven?", the answer is a search, 
 
 ## Related
 
-[Acceptance Criteria](Acceptance-Criteria.md) · [Spec, Plan and Tasks](Spec-Plan-Tasks.md)
+[Acceptance Criteria](Acceptance-Criteria) · [Spec, Plan and Tasks](Spec-Plan-Tasks)

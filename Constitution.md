@@ -2,7 +2,7 @@
 
 **Definition.** The constitution (`docs/00-constitution.md`) is the short list of non-negotiable
 principles for a product. Every spec, plan, task and pull request is checked against it. Changing a
-principle requires a team decision recorded as an [ADR](Architecture-Decision-Record.md).
+principle requires a team decision recorded as an [ADR](Architecture-Decision-Record).
 
 The idea is borrowed from spec-kit's constitution and from how shipped products ended up writing
 one anyway: a page that answers "what do we never do here?" so that agents and people do not
@@ -35,4 +35,4 @@ asked "does this node compute or explain?" and the answer was decided in seconds
 
 ## Related
 
-[ADR](Architecture-Decision-Record.md) · [Spec-Driven Development](Spec-Driven-Development.md)
+[ADR](Architecture-Decision-Record) · [Spec-Driven Development](Spec-Driven-Development)

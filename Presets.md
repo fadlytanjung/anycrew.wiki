@@ -31,4 +31,4 @@ senior engineer would tell a new hire on day one, not a style guide.
 
 ## Related
 
-[Agents, Skills and Rules](Agents-Skills-Rules.md)
+[Agents, Skills and Rules](Agents-Skills-Rules)
