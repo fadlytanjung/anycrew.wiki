@@ -13,6 +13,7 @@
 - [Spec, Plan and Tasks](Spec-Plan-Tasks)
 - [Implementation Status](Implementation-Status)
 - [Gates and Human-in-the-Loop](Gates-and-Human-in-the-Loop)
+- [Patterns and Quality](Patterns-and-Quality)
 
 **Mechanics**
 - [Agents, Skills and Rules](Agents-Skills-Rules)

@@ -16,8 +16,9 @@ order below.
 8. [Agents, Skills and Rules](Agents-Skills-Rules): the three kinds of customisation
 9. [Model Tiers](Model-Tiers): fast, balanced, strong
 10. [Gates and Human-in-the-Loop](Gates-and-Human-in-the-Loop)
-11. [Hooks](Hooks), [Presets](Presets), [Standards](Standards)
-12. [Glossary](Glossary) and [FAQ](FAQ)
+11. [Patterns and Quality](Patterns-and-Quality): architecture styles, design patterns, code smells
+12. [Hooks](Hooks), [Presets](Presets), [Standards](Standards)
+13. [Glossary](Glossary) and [FAQ](FAQ)
 
 ## Where things live
 
